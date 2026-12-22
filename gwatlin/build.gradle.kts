@@ -7,7 +7,7 @@ plugins {
     jacoco
     signing
     id("maven-publish")
-    id("org.jetbrains.dokka") version "2.3.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     kotlin("plugin.serialization") version "2.5.0"
 }
 
